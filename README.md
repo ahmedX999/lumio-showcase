@@ -183,6 +183,7 @@ enforces it.
   both languages, accessibility checks in light and dark in every browser test.
 - **Portable infrastructure.** Plain PostgreSQL, S3-compatible storage, configuration only
   through environment variables, and nothing persistent on local disk.
+- **Infrastructure as code.** Docker for containerization, Terraform for provisioning, Ansible for configuration and Kubernetes for orchestration.
 
 ## Tech stack
 
@@ -194,6 +195,7 @@ enforces it.
 | Documents | pdf.js, Tesseract.js (in the browser), pypdfium2, python-pptx, python-docx |
 | Learning | FSRS spaced-repetition scheduler |
 | Quality | pytest, Ruff, mypy, Bandit, pip-audit, Vitest, Playwright, axe |
+| Infrastructure | Docker, Kubernetes, Terraform, Ansible |
 | Hosting | Cloudflare (website and AI), Render (API) |
 
 ## Status
